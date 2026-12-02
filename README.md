@@ -26,7 +26,7 @@ Landing page for a US med spa with an embedded GHL calendar for free consultatio
 
 Video walkthroughs of each build are on my [Upwork profile](https://www.upwork.com/freelancers/1celestemiguez).
 
-*These are demo/concept builds made in a GHL demo account. Embedded forms and calendars may stop working once that account closes.*
+*Concept builds created to showcase GHL funnel and automation work.*
 
 ---
 **Celeste M.** · GoHighLevel funnels & automations
