@@ -19,6 +19,10 @@ B2B landing page with a native GHL lead form, a thank-you page with a sales-call
 Landing page for a US med spa with an embedded GHL calendar for free consultations, plus SMS confirmation, reminders and a Google review request workflow.
 - Page: [Landing](med-spa/index.html)
 
+### 4. Míguez Interiores: interior design website (in Spanish)
+One-page website for an interior designer, built as a single self-contained HTML file to embed in GHL: services, project galleries with swipeable renders, design styles, service area and WhatsApp contact.
+- Page: [Website](miguez-interiores/index.html)
+
 ## How the pages are built
 - All styles are scoped under one wrapper class, so the code doesn't clash with GHL's theme.
 - Mobile-first, responsive layouts.
