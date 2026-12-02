@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monasterio | Venta mayorista</title>
+</head>
+<body style="margin:0">
+<!-- Monasterio · Landing mayoristas (GHL Custom Code element). Form = native GHL form below. -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+.mn{width:100vw;position:relative;left:50%;margin-left:-50vw !important;--wood:#5A3A22;--oak:#B07A4F;--sand:#EFE6D8;--cream:#F8F4EE;--ink:#2B211A;font-family:'Inter',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+.mn *{box-sizing:border-box}
+.mn h1,.mn h2,.mn h3{font-family:'Cormorant Garamond',serif;color:var(--wood);line-height:1.1;margin:0 0 16px;font-weight:700}
+.mn .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mn .bar{padding:20px 0;border-bottom:1px solid #E2D6C4}
+.mn .bar .wrap{display:flex;justify-content:space-between;align-items:center}
+.mn .logo{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--wood);letter-spacing:3px}
+.mn .logo small{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:3px;color:var(--oak);font-weight:600;text-transform:uppercase}
+.mn .navcta{background:var(--wood);color:#fff !important;text-decoration:none;padding:10px 20px;border-radius:99px;font-size:14px;font-weight:600}
+.mn .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0}
+.mn .eyebrow{display:inline-block;background:var(--sand);color:var(--wood);font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:20px}
+.mn h1{font-size:58px}
+.mn h1 em{font-style:italic;color:var(--oak)}
+.mn .lead{font-size:18px;color:#5C4E43;margin:0 0 28px;max-width:520px}
+.mn .btn{display:inline-block;background:var(--oak);color:#fff !important;text-decoration:none;padding:15px 28px;border-radius:10px;font-weight:600;font-size:16px}
+.mn .facts{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.mn .facts div{font-size:13px;color:#6E6056}
+.mn .facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--wood)}
+.mn .visual{position:relative;height:440px;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#C9A27C 0%,#8E5E3B 55%,#5A3A22 100%)}
+.mn .visual:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(255,255,255,.05) 0 3px,transparent 3px 14px),repeating-linear-gradient(95deg,rgba(0,0,0,.06) 0 2px,transparent 2px 22px)}
+.mn .visual .tag{position:absolute;left:24px;bottom:24px;right:24px;background:rgba(248,244,238,.94);border-radius:14px;padding:18px 20px}
+.mn .visual .tag b{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--wood);display:block}
+.mn .visual .tag span{font-size:13px;color:#6E6056}
+.mn .ph{position:absolute;top:18px;right:18px;background:rgba(0,0,0,.35);color:#fff;font-size:11px;padding:5px 10px;border-radius:6px;letter-spacing:.5px}
+.mn .band{background:var(--wood);color:#F1E7DA;padding:72px 0}
+.mn .band h2{color:#fff;font-size:42px;text-align:center}
+.mn .band .sub{text-align:center;color:#D9C6B0;max-width:620px;margin:0 auto 44px}
+.mn .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mn .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:28px}
+.mn .card .n{font-family:'Cormorant Garamond',serif;font-size:34px;color:#E3B98F}
+.mn .card h3{color:#fff;font-size:24px;margin:6px 0 8px}
+.mn .card p{margin:0;font-size:15px;color:#D9C6B0}
+.mn .who{padding:72px 0}
+.mn .who h2{font-size:40px;text-align:center}
+.mn .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.mn .chips span{background:#fff;border:1px solid #E2D6C4;border-radius:99px;padding:10px 18px;font-size:15px}
+.mn .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.mn .step{background:#fff;border-radius:18px;padding:26px;box-shadow:0 14px 40px rgba(90,58,34,.08)}
+.mn .step i{font-style:normal;display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--sand);color:var(--wood);font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+.mn .step h3{font-size:23px;margin-bottom:6px}
+.mn .step p{margin:0;color:#6E6056;font-size:15px}
+.mn .formhead{text-align:center;padding:64px 0 8px;border-top:1px solid #E2D6C4}
+.mn .formhead h2{font-size:42px}
+.mn .formhead p{color:#6E6056;margin:0 auto;max-width:520px}
+@media(max-width:860px){.mn .hero,.mn .grid3,.mn .steps{grid-template-columns:1fr}.mn h1{font-size:42px}.mn .visual{height:300px}.mn .hero{padding:44px 0}}
+</style>
+<div class="mn">
+ <div class="bar"><div class="wrap"><div class="logo">MONASTERIO<small>Piezas con origen</small></div><a class="navcta" href="#form">Ser mayorista</a></div></div>
+ <div class="wrap hero">
+  <div>
+   <span class="eyebrow">Venta mayorista · Fabricación propia</span>
+   <h1>Muebles de madera con <em>origen</em> para tu local</h1>
+   <p class="lead">Fabricamos muebles de diseño en madera para mueblerías y locales de decoración. Dejanos tus datos y te enviamos el catálogo mayorista y las condiciones para trabajar juntos.</p>
+   <a class="btn" href="#form">Quiero el catálogo mayorista</a>
+   <div class="facts"><div><b>+10 años</b>fabricando muebles</div><div><b>100%</b>fabricación propia</div><div><b>Todo el país</b>envíos a mayoristas</div></div>
+  </div>
+  <div class="visual"><span class="ph">Foto de producto</span><div class="tag"><b>Diseño, madera y oficio</b><span>Cada pieza sale de nuestro taller, lista para tu vidriera.</span></div></div>
+ </div>
+ <div class="band"><div class="wrap">
+  <h2>Por qué trabajar con Monasterio</h2>
+  <p class="sub">Un proveedor directo de fábrica, sin intermediarios, que entiende lo que necesita un local para vender.</p>
+  <div class="grid3">
+   <div class="card"><div class="n">01</div><h3>Fábrica propia</h3><p>Diseñamos y fabricamos cada pieza en nuestro taller, con control de calidad en cada etapa.</p></div>
+   <div class="card"><div class="n">02</div><h3>Envíos a todo el país</h3><p>Coordinamos la logística para que tu pedido llegue a tu local, estés donde estés.</p></div>
+   <div class="card"><div class="n">03</div><h3>Atención mayorista</h3><p>Un contacto directo que te acompaña desde el primer pedido hasta la reposición.</p></div>
+  </div>
+ </div></div>
+ <div class="who"><div class="wrap">
+  <h2>Pensado para</h2>
+  <div class="chips"><span>Mueblerías</span><span>Locales de decoración</span><span>Tiendas de diseño</span><span>Showrooms</span></div>
+  <div class="steps">
+   <div class="step"><i>1</i><h3>Completás el formulario</h3><p>Nos contás de tu negocio y tu ciudad en menos de un minuto.</p></div>
+   <div class="step"><i>2</i><h3>Recibís el catálogo</h3><p>Te llega por email con las condiciones mayoristas actualizadas.</p></div>
+   <div class="step"><i>3</i><h3>Agendás una llamada</h3><p>Elegís día y horario para armar tu primer pedido con nosotros.</p></div>
+  </div>
+ </div></div>
+ <div class="formhead" id="form"><div class="wrap"><h2>Pedí el catálogo mayorista</h2><p>Completá tus datos y te respondemos con el catálogo y las condiciones para tu local.</p></div></div>
+</div>
+
+</body>
+</html>
